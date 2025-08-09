@@ -1,0 +1,20 @@
+# Backup configuration
+backup:
+  source_dir: "/home/fredon/dotfiles"
+  backup_dir: "/home/fredon/Dropbox/archive/dotfiles-backup"
+  max_archives: 5
+
+# GitHub configuration
+github:
+  repo_path: "/home/fredon/dotfiles"
+  commit_prefix: "Update of dotfiles"
+
+# Sync configuration
+sync:
+  stow_source: "/home/fredon/dotfiles"
+
+# Logging
+logging:
+  log_file: "/home/fredon/dotfiles-manager/logs/backup.log"
+  max_log_size: 10485760 # 10MB
+  backup_count: 5
